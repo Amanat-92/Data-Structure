@@ -19,7 +19,7 @@ int main()
 
   cout << "\nEnter your choice: ";
   cin >> choice;
-//
+
   if(choice==1)
   {
    cout << "\nEnter token number: ";
@@ -27,7 +27,7 @@ int main()
    rear++;
    cout << "Token Issued";
   }
-
+//
   else if (choice==2)
   {
    cout << "\n===== WAITING CUSTOMERS =====\n";
